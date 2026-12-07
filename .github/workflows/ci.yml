@@ -357,8 +357,9 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          # Oldest supported interpreter: catches 3.10+ only syntax slipping in.
-          python-version: "3.9"
+          # Oldest supported interpreter per runner: 3.9 on Windows/macOS,
+          # 3.10 on ubuntu-latest (Ubuntu 26.04 dropped Python 3.9 binaries).
+          python-version: ${{ matrix.os == 'ubuntu-latest' && '3.10' || '3.9' }}
 
       - name: Launcher must be stdlib-only and importable
         # It runs BEFORE dependencies exist, so it may not import anything

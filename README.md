@@ -509,12 +509,12 @@ on port 8000), or `npm run dev` in `frontend/` for hot reload on port 3000.
 
 ## 📊 API Reference
 
-**98 registered routes**: 92 under `/api/v1`; the rest are
+**102 registered routes**: 96 under `/api/v1`; the rest are
 system, streaming, WebSocket, and documentation endpoints. `GET /` is excluded:
 it serves the dashboard when `frontend/dist` exists and a build hint when it
 does not, so it is not part of the API surface.
 
-Of the 92 `/api/v1` operations, **89 require a token and 3 are public**.
+Of the 96 `/api/v1` operations, **93 require a token and 3 are public**.
 Everything requires `Authorization: Bearer <token>` except the entries marked
 *public* below.
 
@@ -605,6 +605,10 @@ safety analytics, traffic-flow statistics and signal-optimiser control.
 | `POST` | `/api/v1/faces/register` | **admin** | Register a new face |
 | `DELETE` | `/api/v1/faces/{id}` | **admin** | Delete a registered face |
 | `GET` | `/api/v1/faces/status` | operator | Face recognition health |
+| `GET` | `/api/v1/thermal/palettes` | viewer | Supported thermal false-color palettes and active palette |
+| `GET` | `/api/v1/thermal/calibration` | viewer | Radiometric thermal calibration parameters |
+| `POST` | `/api/v1/thermal/calibration` | operator | Update radiometric thermal calibration |
+| `POST` | `/api/v1/thermal/analyze` | viewer | Analyze thermal frame for hotspots and temperature stats |
 
 ### System & Webcam
 | Method | Path | Role | Description |
