@@ -27,7 +27,7 @@ paddlepaddle>=2.6
 
 # ── Face recognition & emotion analysis ──
 insightface>=0.7
-deepface>=0.0.93
+deepface>=0.0.105
 
 # ── Pose estimation ──
 mediapipe>=0.10
