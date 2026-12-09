@@ -47,7 +47,7 @@ django>=5.0,<6.0
 onnxruntime>=1.32.0
 
 # ── HTTP client (used by the Docker healthcheck and diagnostic scripts) ──
-requests>=2.31
+requests>=2.34.2
 
 # ── Testing & tooling ──
 pytest>=9.1.1
