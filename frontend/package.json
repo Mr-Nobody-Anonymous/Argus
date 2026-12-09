@@ -16,7 +16,7 @@
     "axios": "^1.22.0",
     "date-fns": "^4.4.0",
     "framer-motion": "^14.14.0",
-    "lucide-react": "^1.87.0",
+    "lucide-react": "^1.88.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
