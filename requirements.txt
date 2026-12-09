@@ -22,7 +22,7 @@ python-multipart>=0.0.32
 # ── Computer vision & inference ──
 opencv-python-headless>=5.1.0.95
 ultralytics>=8.1
-torch>=2.1
+torch>=2.15.0
 torchvision>=0.16
 numpy>=1.24,<3.0
 Pillow>=12.3.0
